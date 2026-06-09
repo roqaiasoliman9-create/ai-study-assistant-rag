@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+
+data/chroma_db/
+data/history.json
+data/quiz_history.json
+data/weak_topics.json
+data/ragas_results.json
+
+.DS_Store

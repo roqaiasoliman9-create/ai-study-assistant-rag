@@ -1,0 +1,8 @@
+streamlit
+pypdf
+openai
+python-dotenv
+chromadb
+sentence-transformers
+ragas
+datasets
