@@ -63,7 +63,7 @@ def get_ragas_llm():
         raise ValueError("GROQ_API_KEY not found in .env file")
 
     llm = ChatGroq(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         temperature=0,
         api_key=groq_api_key,
     )
