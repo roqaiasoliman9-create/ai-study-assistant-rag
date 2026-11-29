@@ -153,7 +153,7 @@ def split_text(text: str, chunk_size: int = 200, overlap: int = 50) -> list[str]
 def call_groq(
     system_prompt: str,
     user_prompt: str,
-    model: str = "llama-3.1-8b-instant",
+    model: str = "openai/gpt-oss-120b",
 ) -> str:
     client = get_client()
 
@@ -214,7 +214,7 @@ User request:
 # =========================================================
 def summarize_chunk(client: OpenAI, mode: str, content: str) -> str:
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "system",
@@ -321,7 +321,7 @@ Give a clear, concise answer grounded in the retrieved sources.
 """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "system",
@@ -382,7 +382,7 @@ Content:
 """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "system",
@@ -432,7 +432,7 @@ Be clear, structured, and concise.
 """
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "system",
