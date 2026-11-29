@@ -1,5 +1,7 @@
 # AI Study Assistant RAG
 
+**🌐 Live demo: https://ai-study-suleyman.streamlit.app/**
+
 AI Study Assistant RAG is a document-based AI learning assistant built with Python, Streamlit, ChromaDB, Sentence Transformers, and a Groq/OpenAI-compatible LLM API.
 
 The application helps students upload study materials, process documents, generate summaries, create flashcards, generate quizzes, ask contextual questions, view retrieved source chunks, and track learning progress using Retrieval-Augmented Generation.
